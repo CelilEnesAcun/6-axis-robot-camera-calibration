@@ -1,0 +1,20 @@
+{
+    "robot": {
+        "ip_adresi": "192.168.58.2",
+        "hiz_limiti": 50.0,
+        "ivme_limiti": 50.0
+    },
+    "kamera": {
+        "hareketli_ortalama_kare_sayisi": 30
+    },
+    "kalibrasyon": {
+        "hedef_z_mesafesi_mm": 300.0,
+        "sistematik_x_ofset": -3.00,
+        "sistematik_y_ofset": -2.00,
+        "tolerans_kaba_merkez_mm": 5.0,
+        "tolerans_kaba_aci_derece": 1.5,
+        "tolerans_hassas_merkez_mm": 2.0,
+        "tolerans_hassas_aci_derece": 0.4,
+        "tolerans_yukaridan_z_farki_mm": 6.5
+    }
+}
